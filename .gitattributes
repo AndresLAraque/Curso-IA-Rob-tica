@@ -1,0 +1,5 @@
+# Archivos binarios: Git no los compara ni cambia sus finales de línea
+*.docx binary
+*.pdf  binary
+*.png  binary
+*.jpg  binary

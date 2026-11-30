@@ -1,0 +1,61 @@
+Características del producto
+• Kit completo para iniciación en electrónica y programación.
+• Compatible con Arduino Uno R3 y plataformas derivadas.
+• Ideal para aprendizaje en colegios, universidades y talleres educativos.
+• Incluye sensores, módulos, cables, protoboard y componentes esenciales.
+• Perfecto para proyectos de robótica, automatización y prototipos.
+• Funciona con software Arduino IDE (Windows, Mac, Linux).
+• Accesorios organizados y listos para usarse.
+• Permite más de 20 proyectos básicos y avanzados.
+• Ideal para estudiantes, docentes y aficionados.
+
+Especificaciones técnicas
+• Placa principal: Arduino Uno R3.
+• Conexión USB: Tipo B (estándar).
+• Voltaje de operación: 5V.
+• Compatibilidad: Windows / Mac / Linux.
+• Sensores incluidos: módulos básicos según la versión del kit.
+• Prototipado: protoboard de conexión rápida.
+• Componentes: resistencias, jumpers, cables, LEDs y más.
+• Programación: Arduino IDE con lenguaje tipo C/C++.
+• Orientado a práctica educativa, robótica y electrónica experimental.
+
+Accesorios incluidos
+• 1 Placa compatible Arduino UNO R3.
+• 1 Cable USB tipo A a B.
+• 1 Protoboard 830 puntos.
+• 1 Sensor de humedad de suelo.
+• 1 Sensor DHT11 (temperatura y humedad).
+• 1 Sensor de sonido.
+• 1 Sensor infrarrojo de obstáculo.
+• 1 Sensor de llama.
+• 1 Sensor de luz (LDR).
+• 1 Potenciómetro.
+• 1 Buzzer.
+• 1 LED blanco.
+• 10 LEDs de colores.
+• 4 Pulsadores.
+• 1 Display 7 segmentos.
+• 1 Juego de resistencias surtidas.
+• 1 Juego de cables jumper.
+• 1 Caja organizadora.
+
+
+Material que el docente puede suministrar para un practica y luego debe ser regresado, el material es limitado, no cuenta con fuentes de alimentacion extra, 
+
+2 pantallas LCD
+Un modulo de dos reles inegrados.
+2 motores DC y un motorreductor
+1 sensor soil con su adaptador de señnal
+Una fuente boots CN6009
+dos ventialdores DC
+Un xbee adapter y dos modulos Xbee
+un sensor MQ-5
+hc-sr04
+Ttres potenciometos
+1 multimetro
+5 sensores de flexibilidad 
+1 sensor de presion que al final es circular 
+Un modulo de adquisicion de datos yp-05
+3 reles 
+resistencias
