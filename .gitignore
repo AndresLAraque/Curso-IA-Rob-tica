@@ -3,7 +3,7 @@
 *.tmp
 
 # Copias de respaldo antes de editar un Word
-material/_respaldos/
+Curso_*/_respaldos/
 
 # Sistema operativo
 Thumbs.db
@@ -14,5 +14,10 @@ desktop.ini
 .claude/settings.local.json
 
 # No publicar: datos personales y material con derechos de autor
-/184036.pdf
-/recursos/institucional/2026_Propuesta_instructores_Robotica_e_IA.docx
+/2026_Propuesta_instructores_Robotica_e_IA.docx
+
+# No subir: libros con derechos de autor, repositorios de terceros y datasets pesados
+Curso_*/recursos/libros/
+Curso_*/recursos/modelos/
+Curso_*/recursos/Máscaras Imprimir.pdf
+Curso_*/laboratorios/Datasets/
