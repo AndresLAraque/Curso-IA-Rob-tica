@@ -2,7 +2,7 @@
 
 Dos cursos de diciembre de 2026 (carpetas `Curso_de_Robotica/` y `Curso_de_Fundamentos_de_Inteligencia_Artificial/`), cada uno con 10 sesiones de 4 horas, sus formatos de apoyo y el plan que los origina.
 
-Las reglas de trabajo están en [CLAUDE.md](CLAUDE.md). Última actualización: 4 de diciembre de 2026.
+Las reglas de trabajo están en [CLAUDE.md](CLAUDE.md). Última actualización: 6 de diciembre de 2026.
 
 | Ruta | Horario | Plan |
 |---|---|---|
@@ -130,6 +130,7 @@ Los montajes y programas no se han probado en una placa real.
 | 03 | Préstamo y devolución de material | Cada clase con material prestado | [Word](Curso_de_Fundamentos_de_Inteligencia_Artificial/apoyo/RB_Apoyo_03_Prestamo_y_devolucion.docx) | [md](Curso_de_Fundamentos_de_Inteligencia_Artificial/apoyo/RB_Apoyo_03_Prestamo_y_devolucion.md) |
 | 04 | Plantilla de bitácora | Una por estudiante y por clase (hasta 10) | [Word](Curso_de_Fundamentos_de_Inteligencia_Artificial/apoyo/RB_Apoyo_04_Plantilla_de_bitacora.docx) | [md](Curso_de_Fundamentos_de_Inteligencia_Artificial/apoyo/RB_Apoyo_04_Plantilla_de_bitacora.md) |
 | 05 | Autorización de cuenta del curso (carta de 2 hojas) | Antes de crear cualquier cuenta; la familia devuelve firmada la hoja 2; sin revisión jurídica | [Word](Curso_de_Fundamentos_de_Inteligencia_Artificial/apoyo/RB_Apoyo_05_Autorizacion_de_cuenta_del_curso.docx) | [md](Curso_de_Fundamentos_de_Inteligencia_Artificial/apoyo/RB_Apoyo_05_Autorizacion_de_cuenta_del_curso.md) |
+| 05 · versión larga | Autorización de cuenta del curso, borrador de 4 hojas (con datos del responsable, edades por herramienta y hoja de control interno) | Alternativa a la carta de 2 hojas; requiere revisión jurídica y completar los datos del responsable antes de enviar | [Word](Curso_de_Fundamentos_de_Inteligencia_Artificial/apoyo/RB_Apoyo_05_Autorizacion_de_cuenta_del_curso_Borrador.docx) | [md](Curso_de_Fundamentos_de_Inteligencia_Artificial/apoyo/RB_Apoyo_05_Autorizacion_de_cuenta_del_curso_Borrador.md) |
 
 ### Pendientes de verificación antes de dictar
 

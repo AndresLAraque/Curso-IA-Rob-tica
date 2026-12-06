@@ -4,15 +4,15 @@ Curso de Fundamentos de Inteligencia Artificial · COMFABOY Duitama · 1 al 17 d
 
 Apreciada familia:
 
-En algunas actividades del curso se usan herramientas de internet que piden una **cuenta**. Para proteger la información de su hijo o hija, **no usaremos sus correos personales**, sino una cuenta destinada solo al curso y únicamente con su autorización. Por favor lea esta carta, conversen en familia y **devuelva firmada la hoja 2 antes del miércoles 2 de diciembre**. Conserve esta hoja.
+En algunas actividades del curso se usan herramientas de internet que piden una **cuenta**. Para proteger la información de su hijo o hija, **no usaremos sus correos personales**, sino una cuenta destinada solo al curso y únicamente con su autorización. Por favor lea esta carta, conversen en familia y **devuelva firmada la hoja 2 antes del martes 1 de diciembre**. Conserve esta hoja.
 
 ## Qué cuenta se puede usar
 
 | Edad | Opciones |
 |---|---|
 | Menor de 13 años | Cuenta entregada por la institución, si la ofrece. Si no, participa sin cuenta propia. |
-| 13 años | Cuenta de la institución, si la ofrece, y con ella ChatGPT. Si no, participa sin cuenta propia. |
-| 14 años o más | Cuenta de la institución, o cuenta de Google creada para el curso por el estudiante con ayuda del instructor; también ChatGPT. |
+| 13 años | Cuenta con la institución, si la ofrece, y con ella Google. Si no, participa sin cuenta propia. |
+| 14 años o más | Cuenta de la institución, o cuenta de Google creada para el curso por el estudiante con ayuda del instructor; Aplica para Google y otras plataformas. |
 
 **Sin cuenta propia también se participa:** el instructor maneja la herramienta y el equipo trabaja con él o en papel.
 
@@ -26,7 +26,7 @@ En algunas actividades del curso se usan herramientas de internet que piden una 
 
 ## Sus datos y sus derechos
 
-COMFABOY Duitama es responsable de los datos de este formato. Se usan los datos de la hoja 2 para registrar la autorización, y el nombre, la fecha de nacimiento y el correo del curso para crear y usar la cuenta. Google y OpenAI pueden tratar información en **otros países**, según sus propias condiciones. Autorizar el uso de datos de menores es **voluntario** y negarse no afecta la participación ni la valoración.
+Se usan los datos de la hoja 2 para registrar la autorización, y el nombre, la fecha de nacimiento y el correo del curso para crear y usar la cuenta. Google puede tratar información en **otros países**, según sus propias condiciones. Autorizar el uso de datos de menores es **voluntario** y negarse no afecta la participación ni la valoración.
 
 Según la Ley 1581 de 2012, usted puede conocer, actualizar, rectificar y pedir la supresión de los datos, solicitar prueba de la autorización o revocarla, ante la institución por sus canales de atención o por medio del instructor, y presentar quejas ante la Superintendencia de Industria y Comercio después de reclamar ante la institución.
 
@@ -54,7 +54,7 @@ Marque **Sí** o **No** en cada fila. Una casilla vacía o marcada dos veces se 
 |---|---|---|---|
 | 1 | Use una cuenta del curso entregada por la institución, si la ofrece. |  |  |
 | 2 | Cree con ayuda del instructor una cuenta de Google solo para el curso, para correo y Gemini (desde los 14 años). |  |  |
-| 3 | Tenga una cuenta propia de ChatGPT con el correo del curso (desde los 13 años). |  |  |
+| 3 | Tenga una cuenta propia de OpenIA con el correo del curso (desde los 13 años). |  |  |
 
 Declaro que soy representante legal del estudiante, que recibí y entendí las dos hojas, que **escuché su opinión** y que marqué libremente mis respuestas. Puedo cambiar mi decisión en cualquier momento.
 
