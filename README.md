@@ -1,13 +1,13 @@
-# Material docente · COMFABOY Duitama
+# Material docente · Robótica y Fundamentos de Inteligencia Artificial
 
 Dos cursos de diciembre de 2026 (carpetas `Curso_de_Robotica/` y `Curso_de_Fundamentos_de_Inteligencia_Artificial/`), cada uno con 10 sesiones de 4 horas, sus formatos de apoyo y el plan que los origina.
 
 Las reglas de trabajo están en [CLAUDE.md](CLAUDE.md). Última actualización: 4 de diciembre de 2026.
 
-| Ruta | Horario | Instructor | Plan |
-|---|---|---|---|
-| Ruta A · Robótica y Sistemas Físicos | 8:00 a. m. a 12:00 m. | Andrés Leonardo Araque Mojica | [Plan](Curso_de_Robotica/Plan_Ruta_A_Robotica.md) |
-| Ruta B · Inteligencia Artificial y Sistemas Inteligentes | 2:00 a 6:00 p. m. (por confirmar) | Michel Andrey Amaya Araque | [Plan](Curso_de_Fundamentos_de_Inteligencia_Artificial/Plan_Ruta_B_Inteligencia_Artificial.md) |
+| Ruta | Horario | Plan |
+|---|---|---|
+| Ruta A · Robótica y Sistemas Físicos | 8:00 a. m. a 12:00 m. | [Plan](Curso_de_Robotica/Plan_Ruta_A_Robotica.md) |
+| Ruta B · Inteligencia Artificial y Sistemas Inteligentes | 2:00 a 6:00 p. m. (por confirmar) | [Plan](Curso_de_Fundamentos_de_Inteligencia_Artificial/Plan_Ruta_B_Inteligencia_Artificial.md) |
 
 ## Contenido
 
@@ -31,7 +31,7 @@ Contenido/
 │   ├── Plan_Ruta_A_Robotica.md
 │   ├── clases/                10 guías (.docx + .md) e imagenes/Clase_NN/
 │   ├── apoyo/                 formatos (.docx + .md); anteriores/: reemplazados
-│   ├── recursos/              kit/, libros/, presentaciones/, imagenes/, infografia/
+│   ├── recursos/              kit/, libros/, presentaciones/, imagenes/ (solo local), infografia/
 │   └── laboratorios/          Arduino: Servomotor, Powerful Leelo-Bruticus
 └── Curso_de_Fundamentos_de_Inteligencia_Artificial/   Ruta B (misma estructura)
     ├── Plan_Ruta_B_Inteligencia_Artificial.md
@@ -47,7 +47,7 @@ Contenido/
 | `<curso>/laboratorios/` | Código de prueba | El docente |
 | `<curso>/recursos/` | Insumos del curso | El docente |
 
-Los libros (`recursos/libros/`), `recursos/modelos/`, el PDF de máscaras y `laboratorios/Datasets/` no se suben a git (derechos de autor o peso); viven solo en el equipo del docente.
+Este repositorio es **público**: no incluir nombres de la institución, del lugar, de personas ni datos de estudiantes en el README ni en archivos nuevos. Los libros (`recursos/libros/`), `recursos/modelos/`, `recursos/imagenes/`, el PDF de máscaras y `laboratorios/Datasets/` no se suben a git (derechos de autor o peso); viven solo en el equipo del docente.
 
 ## Convenciones de nombres
 

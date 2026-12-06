@@ -11,6 +11,7 @@ La arquitectura, los índices y el formato de los documentos están en `README.m
 - Después de cambiar un Word, actualizar su `.md` e imágenes. Si el `.md` tiene cambios que no están en el Word, preguntar antes de reemplazarlo.
 - **No dejar PDF ni scripts de generación en el proyecto**; las herramientas van en una carpeta temporal. Los PDF de `recursos/` y los programas de `laboratorios/` de cada ruta son del docente: no se borran.
 - Respetar los nombres `RX_Clase_NN_Tema` y `RX_Apoyo_NN_Tema`, sin tildes ni espacios.
+- **El repositorio es público:** el `README.md` no nombra la institución, el lugar ni las personas; no subir libros ni imágenes de terceros, ni datos de estudiantes.
 - La documentación general va solo en `README.md` y las reglas solo aquí; no crear README ni estándares por carpeta.
 
 ### Contenido
