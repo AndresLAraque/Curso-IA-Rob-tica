@@ -47,7 +47,7 @@ Contenido/
 | `<curso>/laboratorios/` | Código de prueba | El docente |
 | `<curso>/recursos/` | Insumos del curso | El docente |
 
-Este repositorio es **público**: no incluir nombres de la institución, del lugar, de personas ni datos de estudiantes en el README ni en archivos nuevos. Los libros (`recursos/libros/`), `recursos/modelos/`, `recursos/imagenes/`, el PDF de máscaras y `laboratorios/Datasets/` no se suben a git (derechos de autor o peso); viven solo en el equipo del docente.
+Este repositorio es **público**: no incluir nombres de la institución, del lugar, de personas ni datos de estudiantes en el README ni en archivos nuevos. Los libros (`recursos/libros/`), `recursos/modelos/`, `recursos/imagenes/`, el PDF de máscaras y los datasets de `laboratorios/Datasets/` no se suben a git (derechos de autor o peso); viven solo en el equipo del docente. Excepción: `Datasets/Imágenes/natural_images/` sí está en git (origen y licencia sin verificar).
 
 ## Convenciones de nombres
 

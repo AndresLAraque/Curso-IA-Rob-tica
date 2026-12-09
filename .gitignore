@@ -20,5 +20,7 @@ desktop.ini
 Curso_*/recursos/libros/
 Curso_*/recursos/modelos/
 Curso_*/recursos/Máscaras Imprimir.pdf
-Curso_*/laboratorios/Datasets/
+Curso_*/laboratorios/Datasets/Audios/
+Curso_*/laboratorios/Datasets/Imágenes/*
+!Curso_*/laboratorios/Datasets/Imágenes/natural_images/
 Curso_*/recursos/imagenes/
