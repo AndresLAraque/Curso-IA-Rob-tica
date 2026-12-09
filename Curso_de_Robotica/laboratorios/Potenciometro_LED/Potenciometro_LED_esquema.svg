@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="420" viewBox="0 0 760 420" font-family="Arial, sans-serif" font-size="14">
+<rect width="760" height="420" fill="#fff"/>
+<text x="20" y="28" font-size="18" font-weight="bold">Potenciómetro y LED con Arduino Uno (esquema)</text>
+<!-- Arduino -->
+<rect x="30" y="60" width="150" height="320" rx="8" fill="#e6f1f5" stroke="#333" stroke-width="2"/>
+<text x="105" y="90" text-anchor="middle" font-weight="bold">Arduino UNO</text>
+<g fill="#333"><circle cx="180" cy="130" r="4"/><circle cx="180" cy="200" r="4"/><circle cx="180" cy="270" r="4"/><circle cx="180" cy="340" r="4"/></g>
+<text x="170" y="134" text-anchor="end">5V</text>
+<text x="170" y="204" text-anchor="end">A1</text>
+<text x="170" y="274" text-anchor="end">Pin 9 (PWM)</text>
+<text x="170" y="344" text-anchor="end">GND</text>
+<!-- Potenciómetro -->
+<rect x="330" y="110" width="110" height="110" rx="6" fill="#f4f4f4" stroke="#333" stroke-width="2"/>
+<circle cx="385" cy="150" r="22" fill="#ddd" stroke="#333"/><line x1="385" y1="150" x2="397" y2="136" stroke="#333" stroke-width="3"/>
+<text x="385" y="205" text-anchor="middle">Potenciómetro</text>
+<g fill="#333"><circle cx="340" cy="220" r="4"/><circle cx="385" cy="220" r="4"/><circle cx="430" cy="220" r="4"/></g>
+<!-- cables potenciometro -->
+<polyline points="180,130 260,130 260,250 340,250 340,220" fill="none" stroke="#c0392b" stroke-width="3"/>
+<polyline points="180,200 385,200 385,220" fill="none" stroke="#e08e0b" stroke-width="3"/>
+<polyline points="430,220 430,300 400,300 400,340 180,340" fill="none" stroke="#222" stroke-width="3"/>
+<text x="270" y="244" fill="#c0392b">5V (rojo)</text>
+<text x="215" y="192" fill="#b37400">señal (amarillo)</text>
+<text x="300" y="358" >GND (negro)</text>
+<!-- Resistencia y LED -->
+<polyline points="180,270 450,270" fill="none" stroke="#2a7ab0" stroke-width="3"/>
+<rect x="450" y="258" width="70" height="24" fill="#e8d3a8" stroke="#333"/>
+<text x="485" y="252" text-anchor="middle">220 Ω</text>
+<line x1="520" y1="270" x2="580" y2="270" stroke="#2a7ab0" stroke-width="3"/>
+<polygon points="580,250 580,290 620,270" fill="#f66" stroke="#333" stroke-width="2"/>
+<line x1="620" y1="248" x2="620" y2="292" stroke="#333" stroke-width="3"/>
+<text x="580" y="240">+ (pata larga)</text>
+<text x="625" y="312">− (pata corta)</text>
+<polyline points="620,270 680,270 680,340 400,340" fill="none" stroke="#222" stroke-width="3"/>
+<text x="20" y="405" fill="#444">Si el LED no enciende, gírelo: la pata larga va hacia la resistencia.</text>
+</svg>

@@ -32,7 +32,7 @@ Contenido/
 │   ├── clases/                10 guías (.docx + .md) e imagenes/Clase_NN/
 │   ├── apoyo/                 formatos (.docx + .md); anteriores/: reemplazados
 │   ├── recursos/              kit/, libros/, presentaciones/, imagenes/ (solo local), infografia/
-│   └── laboratorios/          Arduino: Servomotor, Powerful Leelo-Bruticus
+│   └── laboratorios/          Arduino: Servomotor, Potenciometro_LED, Sensor_Ultrasonico, Servo_Potenciometro, Sensor_DHT11, Fotoresistencia_LED, Pulsador_LED, Lector_RFID_RC522, Powerful Leelo-Bruticus
 └── Curso_de_Fundamentos_de_Inteligencia_Artificial/   Ruta B (misma estructura)
     ├── Plan_Ruta_B_Inteligencia_Artificial.md
     ├── clases/  apoyo/
@@ -259,6 +259,13 @@ npm run dev
 | Libros de consulta | `Curso_de_Robotica/recursos/libros/` (PDF) |
 | Imágenes de apoyo para las presentaciones | `Curso_de_Robotica/recursos/imagenes/` |
 | Rutina de servomotor | [ino](Curso_de_Robotica/laboratorios/Servomotor/Servomotor.ino) |
+| Potenciómetro y LED (código para Arduino y Tinkercad, y esquema; sin probar) | [ino](Curso_de_Robotica/laboratorios/Potenciometro_LED/Potenciometro_LED.ino) · [esquema](Curso_de_Robotica/laboratorios/Potenciometro_LED/Potenciometro_LED_esquema.svg) · [bloques](Curso_de_Robotica/laboratorios/Potenciometro_LED/Potenciometro_LED_Bloques.html) · [Scratch](Curso_de_Robotica/laboratorios/Potenciometro_LED/Potenciometro_LED_Scratch.sb3) |
+| Sensor ultrasónico HC-SR04 y LED (código, esquema y bloques; sin probar; el HC-SR04 es material prestado) | [ino](Curso_de_Robotica/laboratorios/Sensor_Ultrasonico/Sensor_Ultrasonico.ino) · [esquema](Curso_de_Robotica/laboratorios/Sensor_Ultrasonico/Sensor_Ultrasonico_esquema.svg) · [bloques](Curso_de_Robotica/laboratorios/Sensor_Ultrasonico/Sensor_Ultrasonico_Bloques.html) |
+| Servomotor controlado con potenciómetro (código, esquema y bloques; sin probar) | [ino](Curso_de_Robotica/laboratorios/Servo_Potenciometro/Servo_Potenciometro.ino) · [esquema](Curso_de_Robotica/laboratorios/Servo_Potenciometro/Servo_Potenciometro_esquema.svg) · [bloques](Curso_de_Robotica/laboratorios/Servo_Potenciometro/Servo_Potenciometro_Bloques.html) |
+| Sensor DHT11 y LED (código, esquema y bloques; sin probar; requiere la librería DHT de Adafruit) | [ino](Curso_de_Robotica/laboratorios/Sensor_DHT11/Sensor_DHT11.ino) · [esquema](Curso_de_Robotica/laboratorios/Sensor_DHT11/Sensor_DHT11_esquema.svg) · [bloques](Curso_de_Robotica/laboratorios/Sensor_DHT11/Sensor_DHT11_Bloques.html) |
+| Fotorresistencia (LDR) y LED: luz nocturna (código, esquema y bloques; sin probar; requiere calibrar) | [ino](Curso_de_Robotica/laboratorios/Fotoresistencia_LED/Fotoresistencia_LED.ino) · [esquema](Curso_de_Robotica/laboratorios/Fotoresistencia_LED/Fotoresistencia_LED_esquema.svg) · [bloques](Curso_de_Robotica/laboratorios/Fotoresistencia_LED/Fotoresistencia_LED_Bloques.html) |
+| Pulsador y LED: interruptor que alterna (código, esquema y bloques; sin probar) | [ino](Curso_de_Robotica/laboratorios/Pulsador_LED/Pulsador_LED.ino) · [esquema](Curso_de_Robotica/laboratorios/Pulsador_LED/Pulsador_LED_esquema.svg) · [bloques](Curso_de_Robotica/laboratorios/Pulsador_LED/Pulsador_LED_Bloques.html) |
+| Lector RFID RC522 y LED (ampliación: el módulo no está en el kit ni en el préstamo; código y esquema; sin probar; requiere la librería MFRC522) | [ino](Curso_de_Robotica/laboratorios/Lector_RFID_RC522/Lector_RFID_RC522.ino) · [esquema](Curso_de_Robotica/laboratorios/Lector_RFID_RC522/Lector_RFID_RC522_esquema.svg) |
 | Powerful Leelo-Bruticus (programa, placa y esquema; sin probar) | [ino](Curso_de_Robotica/laboratorios/powerful_leelo_bruticus1.ino) |
 
 ### Ruta B · Inteligencia Artificial

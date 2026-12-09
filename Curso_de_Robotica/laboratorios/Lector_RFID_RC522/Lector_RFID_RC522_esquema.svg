@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600" font-family="Arial, sans-serif" font-size="14">
+<rect width="900" height="600" fill="#fff"/>
+<text x="20" y="28" font-size="18" font-weight="bold">Lector RC522 y dos LED con Arduino Uno (esquema)</text>
+<text x="20" y="48" fill="#c0392b" font-size="13">Ampliación: el RC522 no está en el kit ni en el préstamo. Módulo a 3,3 V.</text>
+<rect x="30" y="70" width="150" height="500" rx="8" fill="#e6f1f5" stroke="#333" stroke-width="2"/>
+<text x="105" y="95" text-anchor="middle" font-weight="bold">Arduino UNO</text>
+<rect x="640" y="85" width="170" height="290" rx="8" fill="#2f6f9f" stroke="#222" stroke-width="2"/>
+<text x="725" y="245" text-anchor="middle" fill="#fff" font-weight="bold" font-size="18">RC522</text>
+<circle cx="180" cy="110" r="4" fill="#333"/><text x="170" y="114" text-anchor="end">3.3V</text>
+<line x1="180" y1="110" x2="640" y2="110" stroke="#c0392b" stroke-width="3"/>
+<circle cx="640" cy="110" r="4" fill="#fff" stroke="#222"/><text x="652" y="114" fill="#fff" font-size="13">3.3V</text>
+<circle cx="180" cy="150" r="4" fill="#333"/><text x="170" y="154" text-anchor="end">Pin 9</text>
+<line x1="180" y1="150" x2="640" y2="150" stroke="#8e44ad" stroke-width="3"/>
+<circle cx="640" cy="150" r="4" fill="#fff" stroke="#222"/><text x="652" y="154" fill="#fff" font-size="13">RST</text>
+<rect x="380" y="139" width="64" height="22" rx="4" fill="#fff4cf" stroke="#b37400"/><text x="412" y="154" text-anchor="middle" font-size="12" fill="#7a4f00">divisor</text>
+<circle cx="180" cy="190" r="4" fill="#333"/><text x="170" y="194" text-anchor="end">Pin 10</text>
+<line x1="180" y1="190" x2="640" y2="190" stroke="#e08e0b" stroke-width="3"/>
+<circle cx="640" cy="190" r="4" fill="#fff" stroke="#222"/><text x="652" y="194" fill="#fff" font-size="13">SDA</text>
+<rect x="380" y="179" width="64" height="22" rx="4" fill="#fff4cf" stroke="#b37400"/><text x="412" y="194" text-anchor="middle" font-size="12" fill="#7a4f00">divisor</text>
+<circle cx="180" cy="230" r="4" fill="#333"/><text x="170" y="234" text-anchor="end">Pin 11</text>
+<line x1="180" y1="230" x2="640" y2="230" stroke="#2e8b57" stroke-width="3"/>
+<circle cx="640" cy="230" r="4" fill="#fff" stroke="#222"/><text x="652" y="234" fill="#fff" font-size="13">MOSI</text>
+<rect x="380" y="219" width="64" height="22" rx="4" fill="#fff4cf" stroke="#b37400"/><text x="412" y="234" text-anchor="middle" font-size="12" fill="#7a4f00">divisor</text>
+<circle cx="180" cy="270" r="4" fill="#333"/><text x="170" y="274" text-anchor="end">Pin 12</text>
+<line x1="180" y1="270" x2="640" y2="270" stroke="#2a7ab0" stroke-width="3"/>
+<circle cx="640" cy="270" r="4" fill="#fff" stroke="#222"/><text x="652" y="274" fill="#fff" font-size="13">MISO</text>
+<circle cx="180" cy="310" r="4" fill="#333"/><text x="170" y="314" text-anchor="end">Pin 13</text>
+<line x1="180" y1="310" x2="640" y2="310" stroke="#b5651d" stroke-width="3"/>
+<circle cx="640" cy="310" r="4" fill="#fff" stroke="#222"/><text x="652" y="314" fill="#fff" font-size="13">SCK</text>
+<rect x="380" y="299" width="64" height="22" rx="4" fill="#fff4cf" stroke="#b37400"/><text x="412" y="314" text-anchor="middle" font-size="12" fill="#7a4f00">divisor</text>
+<circle cx="180" cy="350" r="4" fill="#333"/><text x="170" y="354" text-anchor="end">GND</text>
+<line x1="180" y1="350" x2="640" y2="350" stroke="#222" stroke-width="3"/>
+<circle cx="640" cy="350" r="4" fill="#fff" stroke="#222"/><text x="652" y="354" fill="#fff" font-size="13">GND</text>
+<text x="190" y="104" fill="#c0392b">3,3 V, nunca 5 V</text>
+<circle cx="180" cy="430" r="4" fill="#333"/><text x="170" y="434" text-anchor="end">Pin 5</text>
+<line x1="180" y1="430" x2="290" y2="430" stroke="#2a7ab0" stroke-width="3"/><rect x="290" y="418" width="70" height="24" fill="#e8d3a8" stroke="#333"/><text x="325" y="412" text-anchor="middle">220 Ω</text>
+<line x1="360" y1="430" x2="400" y2="430" stroke="#2a7ab0" stroke-width="3"/><polygon points="400,410 400,450 440,430" fill="#2ecc71" stroke="#333" stroke-width="2"/><line x1="440" y1="410" x2="440" y2="450" stroke="#333" stroke-width="3"/>
+<polyline points="440,430 480,430 480,444" fill="none" stroke="#222" stroke-width="3"/><g stroke="#222" stroke-width="3"><line x1="466" y1="444" x2="494" y2="444"/><line x1="471" y1="451" x2="489" y2="451"/><line x1="476" y1="458" x2="484" y2="458"/></g><text x="498" y="454">a GND (LED verde)</text>
+<circle cx="180" cy="490" r="4" fill="#333"/><text x="170" y="494" text-anchor="end">Pin 6</text>
+<line x1="180" y1="490" x2="290" y2="490" stroke="#2a7ab0" stroke-width="3"/><rect x="290" y="478" width="70" height="24" fill="#e8d3a8" stroke="#333"/><text x="325" y="472" text-anchor="middle">220 Ω</text>
+<line x1="360" y1="490" x2="400" y2="490" stroke="#2a7ab0" stroke-width="3"/><polygon points="400,470 400,510 440,490" fill="#e74c3c" stroke="#333" stroke-width="2"/><line x1="440" y1="470" x2="440" y2="510" stroke="#333" stroke-width="3"/>
+<polyline points="440,490 480,490 480,504" fill="none" stroke="#222" stroke-width="3"/><g stroke="#222" stroke-width="3"><line x1="466" y1="504" x2="494" y2="504"/><line x1="471" y1="511" x2="489" y2="511"/><line x1="476" y1="518" x2="484" y2="518"/></g><text x="498" y="514">a GND (LED rojo)</text>
+<rect x="620" y="410" width="260" height="170" rx="8" fill="#fffdf4" stroke="#b37400"/><text x="750" y="432" text-anchor="middle" font-weight="bold" fill="#7a4f00">Divisor: RST, SDA, MOSI y SCK</text>
+<text x="635" y="512" font-size="12">del pin Arduino</text><line x1="635" y1="480" x2="670" y2="480" stroke="#222" stroke-width="3"/><rect x="670" y="468" width="50" height="24" fill="#e8d3a8" stroke="#333"/><text x="695" y="462" text-anchor="middle" font-size="12">1 kΩ</text><line x1="720" y1="480" x2="800" y2="480" stroke="#222" stroke-width="3"/><circle cx="760" cy="480" r="4" fill="#222"/><text x="808" y="484" font-size="12">al RC522</text>
+<line x1="760" y1="480" x2="760" y2="505" stroke="#222" stroke-width="3"/><rect x="748" y="505" width="24" height="40" fill="#e8d3a8" stroke="#333"/><text x="780" y="530" font-size="12">2 kΩ</text><line x1="760" y1="545" x2="760" y2="555" stroke="#222" stroke-width="3"/><g stroke="#222" stroke-width="3"><line x1="746" y1="555" x2="774" y2="555"/><line x1="751" y1="562" x2="769" y2="562"/><line x1="756" y1="569" x2="764" y2="569"/></g><text x="782" y="565" font-size="12">GND</text>
+<text x="20" y="590" fill="#444" font-size="13">Siga los nombres impresos en el módulo: su orden físico cambia. Pines 11, 12 y 13: bus SPI.</text></svg>
